@@ -1,5 +1,5 @@
 Keplerion wiki!
 
 1. game's idea
-2. [ToDo](ToDo.wiki)
+2. [ToDo](ToDo)
 3. links
