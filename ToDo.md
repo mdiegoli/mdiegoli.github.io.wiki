@@ -8,3 +8,7 @@ https://coderwall.com/p/p4crrq/easy-double-buffering-on-html5-canvas
 
 https://webpack.js.org/guides/asset-management/
 
+**PWA**
+
+https://hacks.mozilla.org/2018/05/progressive-web-games/
+
