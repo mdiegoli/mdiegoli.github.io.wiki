@@ -12,3 +12,5 @@ https://webpack.js.org/guides/asset-management/
 
 https://hacks.mozilla.org/2018/05/progressive-web-games/
 
+https://hacks.mozilla.org/2018/05/progressive-web-apps-core-guides-on-mdn-web-docs/
+
