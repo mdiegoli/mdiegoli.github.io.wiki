@@ -68,3 +68,23 @@
     `console.log('fine') `
 
   `})`
+
+Expected output:
+
+a
+
+b
+
+c
+
+fine
+
+Real output:
+
+a
+
+fine
+
+b
+
+c
