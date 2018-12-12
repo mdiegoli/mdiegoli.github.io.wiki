@@ -1,37 +1,70 @@
-`function a(){`\n
-  `return new Promise((res,rej)=>{`\n
-    `setTimeout((t)=>{`\n
-      `console.log('a')`\n
-      `res();`\n
-    `},2000)`\n
-  `})`\n
-`}`\n
-\n
-`function b(){`\n
-  `return new Promise((res,rej)=>{`\n
-    `setTimeout((t)=>{`\n
-      `console.log('b')`\n
-      `res();`\n
-    `},2000)`\n
-  `})`\n
-`}`\n
-\n
-`function c(){`\n
-  `return new Promise((res,rej)=>{`\n
-    `setTimeout((t)=>{`\n
-      `console.log('c')`\n
-      `res();`\n
-    `},2000)`\n
-  `})`\n
-`}`\n
-\n
-`a().then(`\n
-  `(succ)=>{`\n
-    `b() `\n
-  `}).then(`\n
-  `(succ)=>{`\n
-    `c() `\n
-  `}).then(`\n
-  `(succ)=>{`\n
-    `console.log('fine') `\n
-  `})`\n
+`function a(){`
+
+  `return new Promise((res,rej)=>{`
+
+    `setTimeout((t)=>{`
+
+      `console.log('a')`
+
+      `res();`
+
+    `},2000)`
+
+  `})`
+
+`}`
+
+
+
+`function b(){`
+
+  `return new Promise((res,rej)=>{`
+
+    `setTimeout((t)=>{`
+
+      `console.log('b')`
+
+      `res();`
+
+    `},2000)`
+
+  `})`
+
+`}`
+
+
+`function c(){`
+
+  `return new Promise((res,rej)=>{`
+    `setTimeout((t)=>{`
+
+      `console.log('c')`
+
+      `res();`
+
+    `},2000)`
+
+  `})`
+
+`}`
+
+
+`a().then(`
+
+  `(succ)=>{`
+
+    `b() `
+
+  `}).then(`
+
+  `(succ)=>{`
+
+    `c() `
+
+  `}).then(`
+
+  `(succ)=>{`
+
+    `console.log('fine') `
+
+  `})`
