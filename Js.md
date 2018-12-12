@@ -1,38 +1,38 @@
-var fnP = (fn)=>{
+`var fnP = (fn)=>{`
 
-  return new Promise((res,rej)=>{
+  `return new Promise((res,rej)=>{`
 
-    fn().then(
+    `fn().then(`
 
-      (succ)=>{
+      `(succ)=>{`
 
-        ret()
+        `ret()`
 
-      }
+      `}`
 
-    ).catch(
+    `).catch(`
 
-      (err)=>{
+      `(err)=>{`
 
-        rej()
+        `rej()`
 
-      }
+      `}`
 
-    )
+    `)`
 
-  })
+  `})`
 
-}
+`}`
 
 
-var fnPNoRes = (fn)=>{
+`var fnPNoRes = (fn)=>{`
 
-  return new Promise((res,rej)=>{
+  `return new Promise((res,rej)=>{`
 
-    fn()
+    `fn()`
 
-    ret()
+    `ret()`
 
-  })
+  `})`
 
-}
+`}`
