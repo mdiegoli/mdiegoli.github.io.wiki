@@ -14,3 +14,9 @@ https://hacks.mozilla.org/2018/05/progressive-web-games/
 
 https://hacks.mozilla.org/2018/05/progressive-web-apps-core-guides-on-mdn-web-docs/
 
+**TEXTURE CANVAS**
+
+http://murfy.de/read/webgl-text-rendering
+
+
+
