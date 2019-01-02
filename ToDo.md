@@ -18,7 +18,11 @@ https://hacks.mozilla.org/2018/05/progressive-web-apps-core-guides-on-mdn-web-do
 
 http://murfy.de/read/webgl-text-rendering
 
-https://webglfundamentals.org/webgl/lessons/webgl-3d-textures.html
+https://webgl2fundamentals.org/webgl/lessons/webgl-3d-textures.html
+
+**WEBGL**
+
+https://webgl2fundamentals.org/
 
 
 
