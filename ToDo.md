@@ -24,7 +24,7 @@ https://webgl2fundamentals.org/webgl/lessons/webgl-3d-textures.html
 
 https://webgl2fundamentals.org/
 
-http://twgljs.org/#examples
+https://github.com/greggman/twgl.js
 
 
 
