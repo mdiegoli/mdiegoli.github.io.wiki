@@ -1,11 +1,9 @@
-search on google: cone sphere pipe(s) (javascript), envelope surface javascript sphere (4 teddy?)
+Obj type 1
+draw poliline of interpolated(linear or curve) spheres
 
-https://en.wikipedia.org/wiki/Channel_surface
+Obj 2
+freehand of interpolated(linear or curve) spheres
 
-2d
+You can add a new body pressing button or when you start creating something in a different way (freehand add always a new body)
 
-start from free hand sketch.
-
-In the lines intersections we create join that control line thickness.
-
-Closed shape is a body? Simple lines are arms, legs or tail? A shape at the end of a line is a head?
+When you select a body you can modify it, adding new sphere(starting from the last selected), moving the sphere, translate it, rotate or scale it
